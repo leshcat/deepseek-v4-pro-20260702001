@@ -1,0 +1,4 @@
+## Append samples of your project ##
+resources:
+- ldhq.io_v1alpha1_nginxdeployment.yaml
+# +kubebuilder:scaffold:manifestskustomizesamples

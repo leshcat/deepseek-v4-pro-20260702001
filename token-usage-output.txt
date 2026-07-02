@@ -1,0 +1,129 @@
+═══════════════════════════════════════════════════════════════════════════
+Token Analysis: Session ses_0dcfbc53fffeqqbqGJo8ncf6XJ
+Model: deepseek-v4-pro
+═══════════════════════════════════════════════════════════════════════════
+
+WARNINGS
+───────────────────────────────────────────────────
+- OpenCode export failed for session ses_0dcfbc53fffeqqbqGJo8ncf6XJ. Context sections were skipped: JSON Parse error: Unterminated string
+
+TOKEN BREAKDOWN BY CATEGORY
+─────────────────────────────────────────────────────────────────────────
+Estimated using tokenizer analysis of message content:
+
+Input Categories:
+  SYSTEM    ██████████████░░░░░░░░░░░░░░░░    45.3% (52,872)
+  USER      █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░      3.8% (4,471)
+  TOOLS     ███████████████░░░░░░░░░░░░░░░    50.9% (59,432)
+
+  Subtotal: 116,775 estimated input tokens
+  Note: inferred system/overhead values are heuristic estimates from API telemetry.
+
+Output Categories:
+  ASSISTANT █████░░░░░░░░░░░░░░░░░░░░░░░░░     15.5% (1,776)
+  REASONING █████████████████████████░░░░░     84.5% (9,676)
+
+  Subtotal: 11,452 estimated output tokens
+
+Local Total: 128,227 tokens (estimated)
+
+TOOL USAGE BREAKDOWN
+─────────────────────────────────────────────────────────────────────────
+webfetch             █████████████░░░░░░░░░░░░░░░░░    43.5% (25,847)    3x
+bash                 ████████████░░░░░░░░░░░░░░░░░░    38.8% (23,080)   56x
+read                 █████░░░░░░░░░░░░░░░░░░░░░░░░░     16.3% (9,677)   13x
+todowrite            ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░        0.8% (460)    4x
+task                 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░        0.4% (229)    1x
+write                ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░         0.1% (55)   11x
+question             ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░         0.1% (44)    1x
+edit                 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░         0.1% (40)   10x
+
+TOP CONTRIBUTORS
+─────────────────────────────────────────────────────────────────────────
+• System (inferred from API telemetry) 52,872 tokens (41.2%)
+• webfetch                     25,847 tokens (20.2%)
+• bash                         23,080 tokens (18.0%)
+• read                         9,677 tokens (7.5%)
+• User#1                       2,000 tokens (1.6%)
+
+═══════════════════════════════════════════════════════════════════════════
+MOST RECENT API CALL
+─────────────────────────────────────────────────────────────────────────
+
+Raw telemetry from last API response:
+  Input (fresh):            295 tokens
+  Cache read:           116,480 tokens
+  Output:                     0 tokens
+  Reasoning:                 78 tokens
+  Provider total:       116,853 tokens
+  Cost:              $0.0006
+  ─────────────────────────────────────
+  Total:                116,853 tokens
+
+═══════════════════════════════════════════════════════════════════════════
+SESSION TOTALS (All 84 API calls)
+─────────────────────────────────────────────────────────────────────────
+
+Assistant messages observed: 85 (structural count)
+
+Total tokens processed across the entire session (for cost calculation):
+
+  Input tokens:         489,748 (fresh tokens across all calls)
+  Cache read:         6,445,696 (cached tokens across all calls)
+  Cache write:                0 (tokens written to cache)
+  Output tokens:         27,748 (all model responses)
+  Reasoning tokens:      10,023 (thinking/reasoning)
+  ─────────────────────────────────────
+  Session Total:      6,973,215 tokens (for billing)
+  Cache read calls:          80 / 84
+  Cache write calls:          0 / 84
+
+═══════════════════════════════════════════════════════════════════════════
+SESSION COST
+─────────────────────────────────────────────────────────────────────────
+
+Token usage breakdown:
+  Input tokens:         489,748
+  Output tokens:         27,748
+  Reasoning tokens:      10,023
+  Cache read:         6,445,696
+
+─────────────────────────────────────────────────────────────────────────
+ACTUAL COST (from API):  $0.2693
+
+Note: Actual cost is OpenCode-recorded provider cost. Estimates use live OpenCode model metadata when available, then bundled models.json pricing.
+
+═══════════════════════════════════════════════════════════════════════════
+AVAILABLE SUBAGENTS (in task tool definition)
+─────────────────────────────────────────────────────────────────────────
+
+These subagents are embedded in the task tool description and consume tokens on every API call.
+
+  Subagent               Description                                        Tokens
+  ───────────────────────────────────────────────────────────────────────
+  explore                Fast agent specialized for exploring codebases. U…    ~105
+  general                General-purpose agent for researching complex que…     ~28
+  ───────────────────────────────────────────────────────────────────────
+  Total: ~133 tokens (2 subagents available)
+
+  Note: Full task tool description is ~634 tokens (includes instructions/examples).
+
+═══════════════════════════════════════════════════════════════════════════
+SUBAGENT COSTS (1 child sessions, 6 API calls)
+─────────────────────────────────────────────────────────────────────────
+
+  general                      $0.0122  (102,930 tokens, 6 calls)
+─────────────────────────────────────────────────────────────────────────
+Subagent Total:            $0.0122  (102,930 tokens, 6 calls)
+
+═══════════════════════════════════════════════════════════════════════════
+SUMMARY
+─────────────────────────────────────────────────────────────────────────
+
+                          Cost        Tokens          API Calls
+  Main session:      $    0.2693     6,973,215            84
+  Subagents:         $    0.0122       102,930             6
+─────────────────────────────────────────────────────────────────────────
+  TOTAL:             $    0.2814     7,076,145            90
+
+═══════════════════════════════════════════════════════════════════════════
